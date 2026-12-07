@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/favicon.png">
+  <title>404 · How much am I spending?</title>
+  <style>
+    :root { color-scheme: light dark; --text: #1c1f23; --muted: #5d6670; --line: #e1e4e8; --accent: #0b6b57; --bg: #fff; --soft: #f5f6f7; }
+    @media (prefers-color-scheme: dark) { :root { --text: #e6e8ea; --muted: #9da6ae; --line: #33383e; --accent: #5cc4a6; --bg: #17191c; --soft: #1f2226; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, sans-serif; color: var(--text); background: var(--bg); }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    nav a { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); text-decoration: none; font-size: 14px; }
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
+    section { padding: 32px 0; border-bottom: 1px solid var(--line); }
+    section:last-of-type { border-bottom: 0; }
+    h1 { font-size: 26px; line-height: 1.25; margin: 0 0 4px; }
+    p { margin: 0 0 10px; }
+    a { color: var(--accent); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 20px; color: var(--text); text-decoration: none; font-weight: 600; }
+    .brand img { width: 44px; height: 44px; }
+    .lead { font-size: 18px; color: var(--muted); }
+    .short { background: var(--soft); border-inline-start: 3px solid var(--accent); padding: 12px 16px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="44" height="44">How much am I spending?</a>
+  <section>
+    <p lang="en">Page not found.</p>
+    <p lang="tr">Sayfa bulunamadı.</p>
+    <p lang="ar" dir="rtl">الصفحة غير موجودة.</p>
+    <p lang="es">No se encontró la página.</p>
+    <p lang="pt-BR">Página não encontrada.</p>
+    <p><a href="/">How much am I spending?</a></p>
+  </section>
+</main>
+</body>
+</html>

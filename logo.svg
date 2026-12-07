@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 112 112" width="112" height="112">
+  <!-- Ne kadar harcıyorum? logo: gold coins tumbling away. Drawn from scratch, no fonts or icon sets. -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#0b6b57"/>
+  <g stroke="#9fe1cb" stroke-width="3.6" stroke-linecap="round">
+    <line x1="50" y1="78" x2="60" y2="88"/>
+    <line x1="58" y1="67" x2="66" y2="75"/>
+    <line x1="84" y1="99" x2="91" y2="106"/>
+    <line x1="91" y1="91" x2="96" y2="96"/>
+  </g>
+  <g transform="translate(44 44) scale(1.12)">
+    <circle cy="4" r="20" fill="#b97f1c"/>
+    <circle r="20" fill="#f4c24a"/>
+    <circle r="17.8" fill="none" stroke="#d99a2b" stroke-width="2.6" stroke-dasharray="1.4 2"/>
+    <circle r="13.5" fill="#f7d16c" stroke="#d99a2b" stroke-width="1.8"/>
+    <path d="M-4 -5.5 L1.5 -9 V8" fill="none" stroke="#a86f12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-4.5 8 H7" stroke="#a86f12" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M-14 -7 A15.5 15.5 0 0 1 -6 -14.5" fill="none" stroke="#fff3c4" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(82 78) scale(0.82)">
+    <ellipse cy="4" rx="20" ry="11" fill="#b97f1c"/>
+    <ellipse rx="20" ry="11" fill="#f4c24a"/>
+    <ellipse rx="17.8" ry="9.6" fill="none" stroke="#d99a2b" stroke-width="2.2" stroke-dasharray="1.4 2"/>
+    <ellipse rx="13" ry="7" fill="#f7d16c" stroke="#d99a2b" stroke-width="1.6"/>
+    <path d="M-2 -2.5 L1 -4.3 V3.8" fill="none" stroke="#a86f12" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-2.5 3.8 H4" stroke="#a86f12" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(104 103) rotate(35) scale(0.6)">
+    <rect x="-7" y="-20" width="14" height="40" rx="7" fill="#b97f1c"/>
+    <rect x="-4" y="-20" width="7" height="40" rx="3.5" fill="#f4c24a"/>
+    <line x1="0" y1="-15" x2="0" y2="15" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="1.5 2"/>
+  </g>
+</svg>
